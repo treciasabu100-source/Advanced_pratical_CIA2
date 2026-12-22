@@ -1,0 +1,12 @@
+<div id="quiz"></div>
+
+<script>
+let answers = ["HTML", "CSS", "JavaScript", "Python"];
+
+let div = document.getElementById("quiz");
+answers.forEach(answer => {
+    let btn = document.createElement("button");
+    btn.textContent = answer;
+    div.appendChild(btn);
+});
+</script>
